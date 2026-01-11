@@ -1,3 +1,3 @@
-Java Unit Testing, Test Driven Development refresher and learning resource.
+Java to Maven Migration
 
-This repository serves as a refresh on core Java unit testing principles and a learning resource for AssertJ and Mockito libraries.
+This repository serves as a working example demonstrating the process of converting a traditional Java project into a standardized, buildable Maven project.
